@@ -1,0 +1,6 @@
+Overall WER: 0.2111731843575419
+
+=== Group-wise WER ===
+unknown: 0.2117437722419929
+male: 0.21180555555555555
+female: 0.2
